@@ -1,0 +1,23 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'org.IRMRexGameStudios'
+version = '26W14A'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+application {
+    mainClass = 'org.IRMRexGameStudios.NewRandomGame.ProjectName'
+}
+
+jar {
+    manifest {
+        attributes 'Main-Class': 'org.IRMRexGameStudios.NewRandomGame.ProjectName'
+    }
+    archiveFileName = "Jumper${version}.jar"
+}
